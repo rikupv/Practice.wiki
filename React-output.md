@@ -12,7 +12,9 @@ BabelはIEなどポンコツなブラウザでも動くようにES2015(ES6)以�
 ### webpackとは
 
 
-### React 基礎構文
+### React 導入
+React 要素をルート DOM ノードにレンダーするには、まず ReactDOM.createRoot()に DOM 要素を渡し、root.render() に React 要素を渡します<br>
+
 ```
 const root = ReactDOM.createRoot(
   document.getElementById('root')
@@ -22,5 +24,74 @@ root.render(element);
 ```
 
 document.getElementById メソッドは、idプロパティが指定された文字列に一致する要素を表すElementオブジェクトを返す。<br>
-Elementオブジェクトとは..https://techacademy.jp/magazine/32419
+Elementオブジェクトとは..https://techacademy.jp/magazine/32419<br>
 
+React要素React アプリケーションの最小単位の構成ブロック。
+ブラウザの DOM 要素とは異なり、React 要素はプレーンなオブジェクトであり、安価に作成できる。<br>
+https://zenn.dev/comcha/scraps/c2beeb2b6e5be9<br>
+
+大抵のReactアプリケーションはroot.renderは一回の読み込み
+
+<br>
+
+### Typescriptを使用したpropsの引き渡し(関数コンポーネント)
+<br>
+React.FC VFCは非推奨　
+
+<br>
+
+以下の例をtypescriptでの記述にする<br>
+```
+function Welcome(props) {
+  return <h1>Hello, {props.name}</h1>;
+}
+function App() {
+  return (
+    <div>
+      <Welcome name="Sara" />
+    </div>
+  );
+}
+```
+
+引数で型定義パターン<br>
+
+```
+function Welcome(props:{name:string}){
+  return <h1>Hello, {props.name}</h1>;
+}
+```
+
+typeで型定義を行うパターン<br>
+
+```
+type Props = {
+  name: string;
+}
+function Welcome(props:Props){
+  return <h1>Hello, {props.name}</h1>;
+}
+```
+
+interfaceで行うパターン<br>
+
+```
+interface Props {
+  name: string;
+}
+function Welcome(props:Props){
+  return <h1>Hello, {props.name}</h1>;
+}
+```
+<br>
+
+interfaceとtypeの違いに関して<br>
+https://zenn.dev/luvmini511/articles/6c6f69481c2d17#%E5%A7%8B%E3%82%81
+
+
+どちらを使うか議論<br>
+https://zenn.dev/zaki_yama/scraps/955a2ce0b12922
+
+<br>
+
+### Typescriptを使用したpropsの引き渡し(クラスコンポーネント)
