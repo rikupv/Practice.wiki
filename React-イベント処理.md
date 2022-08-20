@@ -51,5 +51,8 @@ bindメソッドはオブジェクトthisを関数handleClickに紐づけてい�
 bind(this)を使用することによってhandleClick関数内でsetStateなどを使用できる<br>
 
 this.handleClickに代入することによって、オーバーライドした関数(紐づけた関数)を使用できるようになる<br>
+関数コンポーネントなどを使用する方が簡単にできる。
 
-https://numb86-tech.hatenablog.com/entry/2019/12/04/110013
+参考<br>
+https://numb86-tech.hatenablog.com/entry/2019/12/04/110013<br>
+https://blog.junpeko.com/react-bind
