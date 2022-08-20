@@ -46,7 +46,10 @@ this.handleClick = this.handleClick.bind(this);
 
 * クラス内で書かれたthisはそのクラスのインスタンスを指す。
 * コンストラクタで処理するのはインスタンスごとに保持する。<br>
+
 bindメソッドはオブジェクトthisを関数handleClickに紐づけている。this.handleClickというのはToggleインスタンスのメソッドということを表している。<br>
 bind(this)を使用することによってhandleClick関数内でsetStateなどを使用できる<br>
+
+this.handleClickに代入することによって、オーバーライドした関数(紐づけた関数)を使用できるようになる<br>
 
 https://numb86-tech.hatenablog.com/entry/2019/12/04/110013
