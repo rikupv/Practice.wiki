@@ -106,6 +106,23 @@ class Clock extends React.Component {
     this.state = {date: new Date()};
   }
 
+  componentDidMount() {
+    this.timerID = setInterval(
+      () => this.tick(),
+      1000
+    );
+  }
+
+  componentWillUnmount() {
+    clearInterval(this.timerID);
+  }
+
+  tick() {
+    this.setState({
+      date: new Date()
+    });
+  }
+
   render() {
     return (
       <div>
@@ -118,4 +135,73 @@ class Clock extends React.Component {
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(<Clock />);
+```
+
+* TypeScriptの場合<br>
+
+```
+type State = {
+  date:Date
+}
+
+class Clock extends React.Component<{},State>{
+  private timerID: NodeJS.Timeout |undefined; 
+  constructor(props:{}) {
+    super(props);
+    this.state = {date: new Date()};
+
+  }
+
+  componentDidMount() {
+    this.timerID = setInterval(
+      () => this.tick(),
+      1000
+    );
+  }
+  componentWillUnmount() {
+    clearInterval(this.timerID);
+  }
+
+  tick() {
+    this.setState({
+      date: new Date()
+    });
+  }
+  render(){
+    return (
+      <div>
+        <h1>Hello, world!</h1>
+        <h2>now is {this.state.date.toLocaleTimeString()}.</h2>
+      </div>
+    )
+  }
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<Clock />);
+```
+
+<br>
+
+* Stateの型を定義(コンポーネントの状態)
+```
+type State = {
+  date:Date
+}
+```
+
+<br>
+
+* React.componentの型指定<br>
+```
+class Clock extends React.Component<{},State>{
+```
+第一引数はpropsの型、第二引数は状態(State)の型(今回はDate型)<br>
+propsは今回存在しないので空のオブジェクトを指定<br>
+
+<br>
+
+* timerIDの型定義<br>
+```
+private timerID: NodeJS.Timeout |undefined; 
 ```
