@@ -205,4 +205,9 @@ propsは今回存在しないので空のオブジェクトを指定<br>
 ```
 private timerID: NodeJS.Timeout |undefined; 
 ```
-setIntervalは戻り値にインターバルIDを返す
+setIntervalは戻り値にインターバルIDを返す。戻り値の型はNodeJS.Timer<br>
+※window.setInterval()にすると戻り値の型はnumberになる
+
+参考<br>
+https://blog.kubosho.com/entry/setinterval-trap-on-typescript<br>
+https://www.konosumi.net/entry/2019/05/26/150656<br>
