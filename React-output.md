@@ -26,7 +26,7 @@ root.render(element);
 document.getElementById メソッドは、idプロパティが指定された文字列に一致する要素を表すElementオブジェクトを返す。<br>
 Elementオブジェクトとは..https://techacademy.jp/magazine/32419<br>
 
-React要素React アプリケーションの最小単位の構成ブロック。
+React要素とはReact アプリケーションの最小単位の構成ブロック。
 ブラウザの DOM 要素とは異なり、React 要素はプレーンなオブジェクトであり、安価に作成できる。<br>
 https://zenn.dev/comcha/scraps/c2beeb2b6e5be9<br>
 
@@ -94,4 +94,28 @@ https://zenn.dev/zaki_yama/scraps/955a2ce0b12922
 
 <br>
 
-### Typescriptを使用したpropsの引き渡し(クラスコンポーネント)
+### Typescriptを使用したpropsの引き渡し(クラスコンポーネント)<br>
+下記のサイトを参考に<br>
+https://ja.reactjs.org/docs/state-and-lifecycle.html#adding-local-state-to-a-class
+
+* JavaScriptの場合<br>
+```
+class Clock extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = {date: new Date()};
+  }
+
+  render() {
+    return (
+      <div>
+        <h1>Hello, world!</h1>
+        <h2>It is {this.state.date.toLocaleTimeString()}.</h2>
+      </div>
+    );
+  }
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<Clock />);
+```
