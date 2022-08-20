@@ -205,3 +205,4 @@ propsは今回存在しないので空のオブジェクトを指定<br>
 ```
 private timerID: NodeJS.Timeout |undefined; 
 ```
+setIntervalは戻り値にインターバルIDを返す
