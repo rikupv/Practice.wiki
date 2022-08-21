@@ -104,7 +104,8 @@ handleChange(event:React.ChangeEvent<HTMLSelectElement>) {
   }
 ```
 
-Reactのselectタグに関して
+Reactのselectタグに関して。<br>selected 属性の代わりに React は value 属性を親の select タグで使用します。<br>
+→初期化の際に存在するvalueで指定するとその値が選択された状態になる。
 ```
 <select value={this.state.value} onChange={this.handleChange}>
             <option value="grapefruit">Grapefruit</option>
