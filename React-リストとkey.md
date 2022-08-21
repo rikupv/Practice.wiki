@@ -25,4 +25,4 @@ keyはpropsとして引き渡すことは可能だが画面上には出力され
 ![image](https://user-images.githubusercontent.com/64123382/185781243-803af1dc-f9fa-4365-ae8f-d8fab9ced8c9.png)
 
 <br>
-map()の呼びだしの際にkeyが必要。基本的には親要素？
+map()の呼びだしの際にkeyが必要。基本的には親要素？(親要素なしで子の要素にしていてもエラーが出た。)
