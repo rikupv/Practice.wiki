@@ -87,4 +87,12 @@ typeでonClickにどのような関数なのか定義しておく<br>
 
 参考<br>
 https://ja.reactjs.org/docs/faq-functions.html<br>
-https://ja.reactjs.org/docs/conditional-rendering.html
+https://ja.reactjs.org/docs/conditional-rendering.html<br>
+
+
+textareの場合HTMLTextAreaElement
+```
+handleChange(event:React.ChangeEvent<HTMLTextAreaElement>) {
+    this.setState({value: event.target.value});
+  }
+```
