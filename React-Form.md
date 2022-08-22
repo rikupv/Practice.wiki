@@ -24,5 +24,5 @@ https://zenn.dev/fagai/scraps/39800f747d0423<br>
 https://reffect.co.jp/react/react-typescript-event#2MouseEvent<br>
 
 
-以下のURLの箇所が苦戦中。this.setState({[name]:value})
+以下のURLの箇所が苦戦中。this.setState({[name]:value})<br>
 https://ja.reactjs.org/docs/forms.html#handling-multiple-inputs
