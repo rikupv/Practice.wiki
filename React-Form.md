@@ -25,4 +25,8 @@ https://reffect.co.jp/react/react-typescript-event#2MouseEvent<br>
 
 
 以下のURLの箇所が苦戦中。this.setState({[name]:value})<br>
-https://ja.reactjs.org/docs/forms.html#handling-multiple-inputs
+https://ja.reactjs.org/docs/forms.html#handling-multiple-inputs<br>
+
+↑
+ブラケット記法で検索<br>
+https://aknow2.hatenablog.com/entry/2018/11/14/143033
